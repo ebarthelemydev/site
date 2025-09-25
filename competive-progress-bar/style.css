@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Young+Serif&display=swap");
+
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	background: radial-gradient(#946bbd, #310839);
+	color: #fff;
+	font-family: "Poppins";
+}
+
+main {
+	gap: 22px;
+	align-items: center;
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	background: linear-gradient(#13124d, #532f7f);
+	width: max-content;
+	border-radius: 24px;
+	text-align: center;
+	border: solid #946bbd;
+}
+
+.congratulation {
+	color: white;
+}
+
+.tank {
+	color: white;
+	text-align: center;
+}
+
+.top {
+	background-color: #de9f29;
+	font-family: "Poppins";
+	font-weight: 700;
+	border-radius: 4px;
+	padding: 8px;
+	color: white;
+}
+
+.player {
+	display: flex;
+	flex-direction: row;
+	gap: 60px;
+	font-weight: 700;
+}
+
+.palyer1 {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	font-weight: 700;
+}
+
+.progression {
+	font-size: 20px;
+	font-weight: 500;
+}
+
+.nombre {
+	background-color: white;
+	width: 52%;
+	color: #14134d;
+	padding: 4px;
+	border-radius: 99999px;
+	font-weight: 700;
+}
+
+.apparence {
+	background-color: #14134d;
+	width: 100%;
+	color: #14134d;
+	padding: 4px;
+	border-radius: 99999px;
+}

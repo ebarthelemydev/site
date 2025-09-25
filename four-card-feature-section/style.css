@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Young+Serif&display=swap");
+
+* {
+	padding: 0px;
+	margin: 0px;
+}
+
+main {
+	display: flex;
+	width: max-content;
+	align-items: center;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	background-color: #fafafa;
+	font-family: "Poppins";
+}
+
+.middle {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+}
+
+.Calculator {
+	box-shadow: 1px 3px 12px rgb(126, 124, 124);
+	display: flex;
+	flex-direction: column;
+	padding: 40px;
+	border-radius: 20px;
+	border-top: 8px solid #549ef2;
+	width: 25%;
+}
+
+.karma {
+	box-shadow: 1px 3px 12px rgb(126, 124, 124);
+	display: flex;
+	flex-direction: column;
+	padding: 40px;
+	border-radius: 20px;
+	border-top: 8px solid #fcae4a;
+	width: 70%;
+}
+
+.Supervisor {
+	box-shadow: 1px 3px 12px rgb(126, 124, 124);
+	display: flex;
+	flex-direction: column;
+	padding: 40px;
+	border-radius: 20px;
+	border-top: 8px solid #44d3d2;
+}
+
+.builder {
+	box-shadow: 1px 3px 12px rgb(126, 124, 124);
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 10%;
+	padding: 40px;
+	border-radius: 20px;
+	border-top: 8px solid #ea5454;
+	width: 70%;
+}
+
+.img {
+	display: flex;
+	justify-content: flex-end;
+	padding-top: 64px;
+}
+
+.middle {
+	display: flex;
+	flex-direction: column;
+}
+
+p {
+	color: #4d4f62;
+	padding-top: 10px;
+}
+
+h1 {
+	color: #4d4f62;
+	font-weight: 600;
+}
