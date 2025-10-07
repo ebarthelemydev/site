@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Young+Serif&display=swap");
+
+body {
+	background-color: #0b0f14;
+	font-family: "Roboto";
+	color: white;
+	display: flex;
+	justify-content: center;
+	height: 100vh;
+}
+
+.all {
+	justify-content: center;
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+}
+
+.address {
+	background-color: #121821;
+	border-radius: 16px;
+	padding: 14px;
+}
+
+.input {
+	background-color: #0d131b;
+	border-radius: 12px;
+	color: #545454;
+	width: max-content;
+	border: solid 1px #545454;
+	width: 75%;
+	padding: 14px;
+	margin: 8px;
+}
+
+.button {
+	background-color: #5cc8ff;
+	border-radius: 12px;
+	width: 17%;
+	border: none;
+	padding: 5px;
+	font-weight: 800;
+	padding-bottom: 12px;
+	padding-top: 12px;
+}
+
+.sold {
+	background-color: #121821;
+	padding: 18px;
+	border-radius: 16px;
+	width: 30%
+}
+
+.center {
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+}

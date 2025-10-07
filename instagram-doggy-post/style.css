@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Young+Serif&display=swap");
+
+* {
+	padding: 0px;
+	margin: 0px;
+}
+
+body {
+	font-family: "Roboto";
+	display: flex;
+	background-color: #ffb763;
+	height: 100vh;
+	justify-content: center;
+	flex-direction: column;
+	align-items: center;
+}
+
+.more {
+    width: 10%;
+}
+
+.all {
+	background-color: white;
+	border-radius: 12px;
+}
+.haut {
+	display: flex;
+	justify-content: space-between;
+	font-weight: 900;
+	padding-top: 10px;
+	padding-left: 5px;
+	padding-right: 5px;
+    padding-bottom: 10px;
+	align-items: center;
+}
+
+.name {
+	padding-left: 5px;
+	display: flex;
+	align-items: center;
+}
+.A {
+	display: flex;
+}
+
+.millieu {
+	width: 100%;
+}
+
+.millieu img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.bleu {
+	background-color: #1fa1ff;
+	justify-content: start;
+	display: flex;
+	padding: 15px;
+	font-weight: 900;
+	color: white;
+    justify-content: space-between;
+}
+
+.fleche {
+	justify-content: space-between;
+}
+
+.bas {
+	margin: 10px;
+	padding: 15px;
+}
+
+.fleche {
+	display: flex;
+	padding-left: 48%;
+}
